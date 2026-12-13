@@ -16,7 +16,9 @@ flowchart LR
 With Node.js 22 or later, install the [v0.1.0 release](https://github.com/paullarionov/skills-sync/releases/tag/v0.1.0) in your project.
 
 ```sh
-npm install --save-dev https://github.com/paullarionov/skills-sync/releases/download/v0.1.0/skills-sync-0.1.0.tgz
+curl -fsSL -o skills-sync-0.1.0.tgz https://github.com/paullarionov/skills-sync/releases/download/v0.1.0/skills-sync-0.1.0.tgz &&
+echo 'a1bea013ea9b42efc96b7a59b7dd3f10323f7eabfca8f83f14752786bcd66301  skills-sync-0.1.0.tgz' | shasum -a 256 -c - &&
+npm install --save-dev ./skills-sync-0.1.0.tgz
 npx skills-sync import --dry-run
 ```
 

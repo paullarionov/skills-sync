@@ -1,0 +1,26 @@
+{
+  "name": "skills-sync",
+  "version": "0.1.0",
+  "description": "Keep repository instructions and skills in sync across Claude Code, Codex, Cursor and GitHub Copilot.",
+  "type": "module",
+  "bin": { "skills-sync": "bin/skills-sync.js" },
+  "files": ["bin", "src", "CHANGELOG.md"],
+  "engines": { "node": ">=22" },
+  "license": "MIT",
+  "homepage": "https://github.com/paullarionov/skills-sync#readme",
+  "bugs": "https://github.com/paullarionov/skills-sync/issues",
+  "keywords": ["agent-skills", "claude-code", "codex", "cursor", "copilot", "cli"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/paullarionov/skills-sync.git"
+  },
+  "scripts": {
+    "test": "node --test",
+    "test:package": "node scripts/verify-package.js",
+    "demo": "node scripts/demo.js",
+    "check": "node bin/skills-sync.js check --root examples/store"
+  },
+  "dependencies": {
+    "yaml": "^2.9.1"
+  }
+}

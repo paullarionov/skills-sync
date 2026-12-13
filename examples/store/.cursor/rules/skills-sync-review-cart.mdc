@@ -1,0 +1,7 @@
+---
+description: "Review changes to discounts, shipping or cart totals."
+alwaysApply: false
+---
+
+Read and follow [review-cart](.agents/skills/review-cart/SKILL.md) from the repository root.
+Resolve supporting files relative to that skill directory.

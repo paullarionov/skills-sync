@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "files": {
+    ".claude/skills/review-cart/SKILL.md": "4155aebc3cb60105761a69ec24ba5ba4eecea1d9294fccf63f223cf92b17adab",
+    ".claude/skills/review-cart/references/checklist.md": "f9ea46151ccfc397989ce7cbf5b7ed2ed90ffa8eb450982bd7cccaa49fa1d1d2",
+    ".cursor/rules/skills-sync-review-cart.mdc": "2918645b6ce45da9e9f80c8567f84780c090b78114b37652dcee9609aa490551",
+    ".cursor/rules/skills-sync.mdc": "815ad0ad908c1dcf45109da28e1313f9f8fc5266fedaf40e9e3c80c7e969eaf6",
+    ".github/copilot-instructions.md": "8390413ff919c7108feac103a7dad153078f41918e47f6d5d02c5a50a7ad3dfc",
+    "AGENTS.md": "8390413ff919c7108feac103a7dad153078f41918e47f6d5d02c5a50a7ad3dfc",
+    "CLAUDE.md": "8390413ff919c7108feac103a7dad153078f41918e47f6d5d02c5a50a7ad3dfc"
+  }
+}
